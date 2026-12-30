@@ -31,7 +31,7 @@ The chatbot delivers:
 2. *Competitor Products*: CGD, Santander, Millennium, BPI, Optimize, etc.  
 3. *Financial Literacy*: `FAQS_FIDELIDADE_ACADEMIA.pdf`  
 4. *Tax & Regulation*: ASF, BdP, CMVM, TodosContam  
-*(see `data/training_docs/` for organized content)*
+*(documents not included; see [`data/README.md`](data/README.md))*
 
 ---
 

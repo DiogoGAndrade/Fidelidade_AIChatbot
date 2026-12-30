@@ -1,3 +1,3 @@
 # Reports
-- **Fidelidade_Business Case_NOVA IMS.pdf** — official challenge brief.
-- (Optionally add pitch slides or summary report here.)
+
+The challenge brief was supplied by Fidelidade and NOVA IMS and is not redistributed here.

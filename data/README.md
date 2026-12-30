@@ -1,21 +1,15 @@
 # Data
 
-This folder contains all datasets and source documents used to train and evaluate the Fidelidade AI Chatbot.
+The chatbot's knowledge base was built from documents supplied for the course or published by Fidelidade and by
+Portuguese institutions. **They are not included in this repository**, because they belong to their owners and may
+not be redistributed outside the academic scope.
 
-## 📂 Contents
-| File / Folder | Description |
-|----------------|--------------|
-| **FAQS_FIDELIDADE_ACADEMIA.pdf** | Official FAQ document from *Fidelidade Academia*, used for financial literacy and educational responses. |
-| **training_docs/** | Collection of textual materials used to build the knowledge base of the chatbot. Contains four main categories: |
-| ├─ `Product_Info/` — details about *My Savings* and *PPR Evoluir* products. |
-| ├─ `Competitor_Info/` — information about competitor savings and investment products. |
-| ├─ `Financial_Literacy_FAQs/` — frequently asked questions and answers about general financial concepts. |
-| └─ `Tax_Regulation_Guides/` — documents from ASF, BdP, CMVM, and TodosContam with official regulatory and tax rules. |
+| Source type | Used for |
+|---|---|
+| Fidelidade Savings product documents, general conditions and FAQs | Product answers |
+| Fidelidade Academia FAQ | Financial literacy answers |
+| Market overviews of savings products | Comparison with competitors |
+| ASF, Banco de Portugal, CMVM and Todos Contam | Regulation and tax |
 
-## 💡 Usage
-All these documents were processed via:
-- Text extraction (PDF, DOCX, and HTML)
-- Chunking into ~500 tokens
-- Embedding generation and similarity search for contextual retrieval
-
-> ⚠️ These materials are proprietary or publicly available from Fidelidade and official Portuguese institutions. Redistribution outside the academic scope is not allowed.
+The notebook does not read these files. It calls an Azure OpenAI assistant by its ID, so running it needs
+an Azure key and an assistant with its own document store.
